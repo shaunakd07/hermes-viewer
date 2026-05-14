@@ -2,7 +2,7 @@
 
 Local desktop-first interface for Hermes Agent.
 
-This project is not just a chat transcript viewer. The goal is a complete interactive Hermes UI with a better experience than the terminal CLI while preserving Hermes behavior.
+ The goal is a complete interactive Hermes UI with a better experience than the terminal CLI while preserving Hermes behavior.
 
 ## Goal
 
